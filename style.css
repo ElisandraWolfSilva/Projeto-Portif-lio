@@ -1,0 +1,338 @@
+/* ESTILIZAÇÃO GERAL*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", serif;
+}
+
+body{
+    background-color: rgb(8, 8, 8);
+    height: 100vh;
+}
+
+.interface{
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.Flex{
+    display: flex;
+}
+
+.btn-contato button{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: rgb(255, 242, 0);
+    color: rgb(255, 255, 255);
+    border: 0;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 2s;
+}
+
+h2.titulo{
+    color:rgb(255, 255, 255);
+    font-size: 38px;
+    text-align: center;
+}
+
+h2.titulo span{
+    color: rgb(255, 242, 0);
+}
+
+button:hover, form .btn-enviar input:hover{
+    box-shadow: 0px 0px 8px rgb(222, 246, 5);
+    color: antiquewhite;
+    transform: scale(1.05);
+}
+
+
+/* ESTILIZAÇÃO DO CABEÇALHO */
+header{
+    padding: 40px 4%;
+}
+
+header > .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a{
+    color: rgb(66, 65, 65);
+    text-decoration: none;
+    display: inline-block;
+    transition: .2s;
+
+}
+
+header a:hover{
+    color: rgb(245, 242, 242);
+    transform: scale(1.05);
+}
+
+header nav ul{
+    list-style-type: none;
+}
+
+header nav ul li{
+    display: inline-block;
+    padding: 0 40px;
+}
+
+
+/* ESTILO DO TOPO DO SITE */
+section.Topo-do-site{
+    padding: 80px 10%;
+}
+
+section .Topo-do-site.Flex{
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.Topo-do-site h1{
+    color: rgb(253, 253, 249);
+    font-size: 42px;
+    line-height: 40px;
+}
+
+.Topo-do-site .txt-topo-site h1 span{
+    color: rgb(250, 242, 4);
+}
+
+.Topo-do-site .txt-topo-site p{
+    color: rgb(251, 250, 249);
+    margin: 40px 20px;
+}
+
+.Topo-do-site .img-topo-site img{
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;
+
+}
+
+@keyframes flutuar{
+    0%{
+        top: 0;
+    }
+    100%{
+        top: 30px;
+    }
+}
+
+/* ESTILO DAS ESPECIALIDADES */
+section.Especialidades{
+    padding: 40px 2%;
+}
+
+section.Especialidades .Flex{
+    gap: 60px;
+}
+
+.Especialidades .especialidades-box{
+    color: rgb(251, 250, 249);
+    padding: 40px;
+    border-radius: 20px;
+    margin-top: 45px;
+    transition: .2s;
+}
+
+.Especialidades .especialidades-box:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(251, 250, 249, 0.36);
+}
+
+.Especialidades .especialidades-box i{
+    font-size: 70px;
+    color: rgb(250, 242, 4);
+}
+
+.Especialidades .especialidades-box h3{
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+/* ESTILO DOO SOBRE */
+section.sobre{
+    padding: 80px 4%;
+}
+
+.img-sobre .Flex{
+    margin: 20px 60px;
+}
+
+section .sobre .Flex{
+    margin: 30px 0;
+    align-items: center;
+    gap: 60px;
+}
+  
+.sobre .txt-sobre{
+    color: antiquewhite;
+}
+
+.sobre .txt-sobre h2{
+    font-size: 40px;
+    line-height: 40px;
+    margin-bottom: 30px;
+    margin: 20px 60px;
+}
+
+.sobre .txt-sobre h2 span{
+    color: rgb(250, 242, 4);
+    display: block;
+}
+
+.sobre .txt-sobre p{
+    margin: 20px 60px;
+    text-align: justify;
+}
+
+.btn-social button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color:rgb(250, 242, 4);
+    font-size: 22px;
+    cursor: pointer;
+    padding: 0 5px;
+    transition: .2s;
+}
+
+
+/* ESTILO DO PORTFÓLIO */
+section .portfolio{
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #FFFFFF1D;
+}
+
+.portfolio{
+    box-shadow: 0 0 40px 10px #FFFFFF1D;
+    padding: 80px 4%;
+}
+
+section .portfolio .Flex{
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.portfolio .img-port{
+    width: 375px;
+    height: 480px;
+    margin: 60px 60px;
+    background-size: cover;
+    background-position: 100% 0%;
+    transition: 8s;
+    cursor: pointer;
+    border-radius: 40px;
+    position: relative;
+}
+
+.img-port:hover{
+    background-position: 100% 100%;
+}
+
+.orverlay{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000b8;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #fff;
+    opacity: 0;
+    transition: .5s;
+}
+
+.orverlay:hover{
+    opacity: 1;
+}
+
+/* ESTILO DO FORMULARIO */
+section .formulario{
+    padding: 80px 4%;
+}
+
+.formulario{
+    padding: 80px 4%;
+}
+
+form{
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+form input, form textarea{
+    width: 100%;
+    background-color: #242424;
+    border: 0;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 18px;
+}    
+
+form textarea{
+    resize: none;
+    max-height: 200px;
+}
+
+form .btn-enviar{
+    margin-top: 20px;
+    text-align: center;
+} 
+
+form .btn-enviar input{
+    width: 120px;
+    background-color: rgb(250, 242, 4);
+    color: #000;
+    font-size: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+/* ESTILO DO RODAPE */
+footer{
+    padding: 60px 4%;
+    box-shadow: 0 0 40px 10px #FFFFFF1D;
+    margin-top: 60px;
+}
+
+footer .Flex{
+    justify-content: space-between;
+}
+
+footer .line-footer{
+    padding: 20px 0;
+}
+
+.borda{
+    border-top: 2px solid rgb(250, 242, 4);
+}
+
+footer .line-footer p i{
+    color: rgb(250, 242, 4);
+    font-size: 22px;
+}
+
+footer .line-footer p a{
+    color: #fff;
+}
+
